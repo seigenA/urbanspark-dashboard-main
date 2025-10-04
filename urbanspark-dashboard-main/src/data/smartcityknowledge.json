@@ -1,0 +1,145 @@
+{
+  "knowledge": [
+    {
+      "id": 1,
+      "keywords": ["traffic", "congestion", "transport", "vehicles", "cars"],
+      "category": "Traffic",
+      "answers": [
+        "Smart traffic systems use AI to optimize signal timing, reducing congestion by up to 30%. Real-time data from sensors and cameras helps predict traffic patterns.",
+        "IoT-enabled traffic lights adapt to real-time vehicle flow, minimizing wait times and improving overall city mobility.",
+        "Predictive analytics can forecast traffic congestion hours in advance, allowing for dynamic route recommendations."
+      ],
+      "sources": ["Smart City Journal 2024", "IoT Traffic Research"],
+      "tags": ["AI", "IoT", "Optimization"]
+    },
+    {
+      "id": 2,
+      "keywords": ["energy", "power", "electricity", "renewable", "solar", "wind"],
+      "category": "Energy",
+      "answers": [
+        "Smart grids use AI to balance renewable energy sources like solar and wind, reducing waste by 20-40%.",
+        "Real-time energy monitoring helps identify consumption patterns, enabling cities to optimize power distribution.",
+        "IoT sensors in buildings automatically adjust lighting and HVAC systems, cutting energy costs by up to 35%."
+      ],
+      "sources": ["Energy Efficiency Report 2024"],
+      "tags": ["Renewable", "Smart Grid", "Efficiency"]
+    },
+    {
+      "id": 3,
+      "keywords": ["iot", "sensors", "devices", "connectivity", "network"],
+      "category": "IoT",
+      "answers": [
+        "IoT networks connect millions of sensors across a city, providing real-time data on everything from air quality to parking availability.",
+        "5G networks enable ultra-low latency communication between IoT devices, crucial for autonomous vehicles and emergency response.",
+        "Edge computing processes IoT data locally, reducing network load and enabling faster decision-making."
+      ],
+      "sources": ["IoT World Forum 2024"],
+      "tags": ["5G", "Edge Computing", "Connectivity"]
+    },
+    {
+      "id": 4,
+      "keywords": ["sustainability", "environment", "green", "eco", "carbon"],
+      "category": "Sustainability",
+      "answers": [
+        "Smart cities can reduce carbon emissions by 30-50% through optimized transport, energy, and waste management.",
+        "AI-powered environmental monitoring tracks air and water quality in real-time, alerting authorities to pollution hotspots.",
+        "Green infrastructure like smart parks and urban forests use IoT sensors to optimize irrigation and maintenance."
+      ],
+      "sources": ["UN Sustainability Goals 2024"],
+      "tags": ["Carbon Neutral", "Green Tech", "Climate"]
+    },
+    {
+      "id": 5,
+      "keywords": ["safety", "security", "crime", "surveillance", "emergency"],
+      "category": "Safety",
+      "answers": [
+        "AI-powered surveillance systems can detect anomalies and alert authorities within seconds, improving response times by 40%.",
+        "Smart emergency response uses real-time data to dispatch resources to the right location faster.",
+        "Predictive policing algorithms analyze crime patterns to allocate officers more effectively."
+      ],
+      "sources": ["Public Safety Tech Review"],
+      "tags": ["AI", "Surveillance", "Emergency"]
+    },
+    {
+      "id": 6,
+      "keywords": ["waste", "garbage", "recycling", "trash", "disposal"],
+      "category": "Waste",
+      "answers": [
+        "Smart bins use sensors to detect fill levels, optimizing collection routes and reducing fuel consumption by 30%.",
+        "AI-powered sorting systems can increase recycling accuracy to over 90%, reducing landfill waste.",
+        "Blockchain technology tracks waste from source to disposal, ensuring transparency in recycling programs."
+      ],
+      "sources": ["Waste Management Innovation 2024"],
+      "tags": ["Recycling", "Optimization", "Blockchain"]
+    },
+    {
+      "id": 7,
+      "keywords": ["water", "leak", "sewage", "drinking", "supply"],
+      "category": "Water",
+      "answers": [
+        "IoT sensors detect water leaks in real-time, preventing billions of liters of water loss annually.",
+        "Smart water meters provide households with usage insights, reducing consumption by up to 15%.",
+        "AI predicts water demand patterns, helping cities optimize reservoir management and prevent shortages."
+      ],
+      "sources": ["Water Conservation Report 2024"],
+      "tags": ["Conservation", "Leak Detection", "Smart Meters"]
+    },
+    {
+      "id": 8,
+      "keywords": ["parking", "spaces", "cars", "availability"],
+      "category": "Parking",
+      "answers": [
+        "Smart parking systems guide drivers to available spots using real-time sensor data, reducing search time by 70%.",
+        "Dynamic pricing adjusts parking fees based on demand, optimizing space usage in busy areas.",
+        "Mobile apps let citizens reserve parking spots in advance, reducing congestion around popular destinations."
+      ],
+      "sources": ["Urban Mobility Solutions 2024"],
+      "tags": ["IoT", "Optimization", "Mobile Apps"]
+    },
+    {
+      "id": 9,
+      "keywords": ["autonomous", "self-driving", "driverless", "av", "autonomous vehicles"],
+      "category": "Autonomous Vehicles",
+      "answers": [
+        "Autonomous vehicles communicate with smart infrastructure to navigate safely, reducing accidents by up to 90%.",
+        "AI-powered traffic management prioritizes autonomous vehicle routes, improving overall traffic flow.",
+        "Shared autonomous fleets can reduce the number of cars on the road by 60%, freeing up parking space."
+      ],
+      "sources": ["AV Technology Report 2024"],
+      "tags": ["AI", "Safety", "V2X"]
+    },
+    {
+      "id": 10,
+      "keywords": ["hello", "hi", "hey", "greetings", "howdy"],
+      "category": "Greeting",
+      "answers": [
+        "Hello! I'm your Smart City AI assistant. Ask me anything about traffic, energy, IoT, sustainability, or other smart city topics!",
+        "Hi there! 👋 I'm here to help you learn about smart cities. What would you like to know?",
+        "Hey! Welcome to the Smart City AI Assistant. How can I help you today?"
+      ],
+      "tags": ["Casual"]
+    },
+    {
+      "id": 11,
+      "keywords": ["thanks", "thank you", "appreciate", "helpful"],
+      "category": "Thanks",
+      "answers": [
+        "You're welcome! Feel free to ask me anything else about smart cities.",
+        "Happy to help! Let me know if you have more questions.",
+        "Glad I could assist! Explore more smart city topics anytime."
+      ],
+      "tags": ["Casual"]
+    },
+    {
+      "id": 12,
+      "keywords": ["bye", "goodbye", "see you", "later"],
+      "category": "Goodbye",
+      "answers": [
+        "Goodbye! Come back anytime to learn more about smart cities.",
+        "See you later! Keep exploring smart city innovations!",
+        "Take care! Feel free to return with more questions."
+      ],
+      "tags": ["Casual"]
+    }
+  ]
+}
